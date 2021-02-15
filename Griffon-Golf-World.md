@@ -1,3 +1,1 @@
-Welcome to the mega-golf-griffon wiki!
-
-The two of us
+The two of us have made a game
