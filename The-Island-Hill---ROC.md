@@ -1,0 +1,1 @@
+This level is set on one singular small island, with a large curving hill that you will have to climb in order to reach the hole and move on!
