@@ -1,0 +1,1 @@
+This level takes place on a grass filled island, with a few sand-pits and a golf hole.
