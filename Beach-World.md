@@ -1,0 +1,1 @@
+This level takes place on a sandy beachside island with a few palm trees and another golf hole.
