@@ -1,1 +1,1 @@
-This level is set on one singular small island, with a large curving hill that you will have to climb in order to reach the hole and move on!
+This level is set on one singular small island, with a large curving hill that you will have to climb in order to reach the hole and move on! Along the hill there are rocks and bushes that block your path as you struggle up this rough and uneven hill to get to the top. You may choose to slowly climb up or leap straight to the top using the bumps as a ramp!
