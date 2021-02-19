@@ -1,0 +1,1 @@
+Some of the islands are closer together, and this hole shows just that. Balance along some planks of wood that bridge between the isle's to reach the hole at the end! Be careful not to fall off into the shark infested waters!
